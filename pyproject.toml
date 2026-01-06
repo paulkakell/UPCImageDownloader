@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "upc-image-downloader"
+version = "0.1.0"
+description = "UPC lookup and image downloader using UPCitemdb"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+  "requests>=2.31.0",
+  "Pillow>=10.0.0",
+  "python-dotenv>=1.0.0",
+]
