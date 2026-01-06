@@ -57,6 +57,3 @@ python -m upc_image_downloader --upc 012345678905 --out ./images --max-images 5 
 - The UPCitemdb trial endpoint is rate-limited and may return `EXCEED_LIMIT` when you hit the cap. citeturn0search13
 - Some image URLs may be dead or blocked; the tool skips failures and continues.
 
-## License
-
-MIT. See `LICENSE`.
